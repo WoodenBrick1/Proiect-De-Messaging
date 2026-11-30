@@ -1,0 +1,14 @@
+
+[{
+    "id": 0,
+    "name": "Test",
+    "messages": [{"user": "Robert", "message" : "Hi!"},
+                 {"user": "Robert", "message" : "Anyone here?"},
+                {"user": "John", "message" : "how are you"}]
+},
+{
+    "id": 1,
+    "name": "Another test",
+    "messages": [{"user": "Joe", "message" : "Hellooo!"},
+                 {"user": "Jonathan", "message" : "Hiiii "}]
+}]
